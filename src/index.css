@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  /*
+   * Coinbase Design System (CDS) Core Tokens
+   */
+
+  /* Brand / Primary */
+  --color-primary: rgb(0, 82, 255);
+  /* blue60 */
+  --color-primary-hover: rgba(0, 72, 224, 0.88);
+  /* bgBrandHovered */
+  --color-primary-pressed: rgba(0, 67, 209, 0.82);
+  /* bgBrandPressed */
+  --color-primary-wash: rgb(245, 248, 255);
+  /* blue0 */
+
+  /* Backgrounds */
+  --color-background: rgb(255, 255, 255);
+  /* gray0 */
+  --color-background-alternate: rgb(238, 240, 243);
+  /* gray10 */
+  --color-background-inverse: rgb(10, 11, 13);
+  /* gray100 */
+  --color-background-overlay: rgba(50, 53, 61, 0.33);
+
+  /* Foreground/Text */
+  --color-text-main: rgb(10, 11, 13);
+  /* gray100 */
+  --color-text-muted: rgb(91, 97, 110);
+  /* gray60 */
+  --color-text-inverse: rgb(255, 255, 255);
+  /* gray0 */
+
+  /* Semantic Colors */
+  --color-success: rgb(9, 133, 81);
+  /* green60 */
+  --color-success-wash: rgb(245, 255, 251);
+  /* green0 */
+  --color-warning: rgb(237, 112, 47);
+  /* orange40 */
+  --color-warning-wash: rgb(255, 250, 245);
+  /* orange0 */
+  --color-error: rgb(207, 32, 47);
+  /* red60 */
+  --color-error-wash: rgb(255, 245, 246);
+  /* red0 */
+
+  /* Lines & Borders */
+  --color-border: rgba(91, 97, 110, 0.2);
+  /* gray60 20% */
+  --color-border-heavy: rgba(91, 97, 110, 0.66);
+  /* gray60 66% */
+
+  /* Shadows */
+  --shadow-elevation1: 0px 8px 12px rgba(0, 0, 0, 0.12);
+  --shadow-elevation2: 0px 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* Typography */
+  --font-display: CoinbaseDisplay, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sans: CoinbaseSans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-text: CoinbaseText, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: CoinbaseMono, Consolas, "Liberation Mono", Courier, monospace;
+
+  /* Font Sizes */
+  --font-size-display1: 4rem;
+  /* 64px */
+  --font-size-display2: 3rem;
+  /* 48px */
+  --font-size-display3: 2.5rem;
+  /* 40px */
+  --font-size-title1: 1.75rem;
+  /* 28px */
+  --font-size-title2: 1.75rem;
+  /* 28px */
+  --font-size-title3: 1.25rem;
+  /* 20px */
+  --font-size-title4: 1.25rem;
+  /* 20px */
+  --font-size-headline: 1rem;
+  /* 16px */
+  --font-size-body: 1rem;
+  /* 16px */
+  --font-size-label1: 0.875rem;
+  /* 14px */
+  --font-size-label2: 0.875rem;
+  /* 14px */
+  --font-size-caption: 0.8125rem;
+  /* 13px */
+  --font-size-legal: 0.8125rem;
+  /* 13px */
+
+  /* Spacing (Tailwind uses these via the spacing scale, but we can configure base variables if needed) */
+  --spacing-cds-0: 0px;
+  --spacing-cds-1: 8px;
+  --spacing-cds-2: 16px;
+  --spacing-cds-3: 24px;
+  --spacing-cds-4: 32px;
+  --spacing-cds-5: 40px;
+  --spacing-cds-6: 48px;
+  --spacing-cds-7: 56px;
+  --spacing-cds-8: 64px;
+  --spacing-cds-9: 72px;
+  --spacing-cds-10: 80px;
+
+  /* Border Radius */
+  --radius-cds-100: 4px;
+  --radius-cds-200: 8px;
+  --radius-cds-300: 12px;
+  --radius-cds-400: 16px;
+  --radius-cds-500: 24px;
+  --radius-cds-600: 32px;
+  --radius-cds-pill: 100000px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-text-main antialiased font-sans;
+  }
+
+  /* Emulate CDS font faces (fallbacks unless the webfonts are loaded) */
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
